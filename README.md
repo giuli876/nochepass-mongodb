@@ -3,6 +3,7 @@
 > **Proyecto Final Integrador — Bases de Datos III**  
 > **Motor:** MongoDB (Replica Set local de 3 nodos con autorización y transacciones ACID)  
 > **Base de datos:** `nochepass_db`
+> **Autores:** `Giuliana Martinez, Sebastian Vidal`
 
 ---
 
