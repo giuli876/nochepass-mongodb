@@ -305,7 +305,7 @@ db.tickets_consumiciones.findOne({
   codigo_qr: "NP-2026-0001"
 });
 ```
-> *Evidencia (![Evidencia](docs/img/02-consulta-lectura1.png))*: captura de salida en `mongosh` o Compass mostrando el documento único recuperado vía índice `ux_tickets_qr`.
+> *Evidencia (![Evidencia](docs/img/02-consultas-lectura-1-2.png))*: captura de salida en `mongosh` o Compass mostrando el documento único recuperado vía índice `ux_tickets_qr`.
 
 #### Lectura 2 — Operadores de comparación (`$in` y `$lt`)
 - **Problema de negocio**: identificar qué tragos o botellas activos tienen menos de 30 unidades en barra para reponer antes de abrir puertas.
@@ -316,7 +316,7 @@ db.productos_combos.find({
   stock_disponible: { $lt: 30 }
 }).sort({ stock_disponible: 1 });
 ```
-> *Evidencia (![Evidencia](docs/img/03-consulta-lectura2.png))*: muestra el resultado filtrado y ordenado por stock ascendente.
+> *Evidencia (![Evidencia](docs/img/02-consultas-lectura-1-2.png))*: muestra el resultado filtrado y ordenado por stock ascendente.
 
 #### Lectura 3 — Propiedades anidadas con notación de punto (*dot notation*)
 - **Problema de negocio**: listar los tickets VIP activos para el evento en curso `"Session House Verano"` para control de acceso en sector VIP.
@@ -327,7 +327,7 @@ db.tickets_consumiciones.find({
   estado: "activo"
 });
 ```
-> *Evidencia (![Evidencia](docs/img/04-consulta-lectura3.png))*: demuestra la consulta directa sobre subdocumentos embebidos sin desarmar estructuras.
+> *Evidencia (![Evidencia](docs/img/04-consultas-lectura-3-4.png))*: demuestra la consulta directa sobre subdocumentos embebidos sin desarmar estructuras.
 
 #### Lectura 4 — Proyección excluyendo explícitamente el `_id`
 - **Problema de negocio**: alimentar las pantallas públicas de la barra mostrando únicamente nombre, categoría y precio de la carta activa, ocultando `_id` y stock interno.
@@ -337,7 +337,7 @@ db.productos_combos.find(
   { _id: 0, nombre: 1, categoria: 1, precio_lista: 1 }
 ).sort({ categoria: 1, precio_lista: 1 });
 ```
-> *Evidencia (![Evidencia](docs/img/05-consulta-lectura4.png))*: verifica que los documentos devueltos no contienen `_id`.
+> *Evidencia (![Evidencia](docs/img/04-consultas-lectura-3-4.png))*: verifica que los documentos devueltos no contienen `_id`.
 
 #### Lectura 5 — Filtro sobre elementos de un arreglo con `$elemMatch`
 - **Problema de negocio**: detectar tickets vigentes que aún tengan al menos un ítem de tipo `"combo"` con `cantidad_restante >= 1` (ambas condiciones sobre el mismo subdocumento).
@@ -370,7 +370,7 @@ db.productos_combos.updateOne(
   }
 );
 ```
-> *Evidencia (![Evidencia](docs/img/07-consulta-escritura1.png))*: muestra `matchedCount: 1, modifiedCount: 1` y el campo nuevo persistido.
+> *Evidencia (![Evidencia](docs/img/07-consultas-escrituras.png))*: muestra `matchedCount: 1, modifiedCount: 1` y el campo nuevo persistido.
 
 #### Escritura 2 — Actualización atómica con `$inc`
 - **Problema de negocio**: sumar 25 unidades al stock de `"Daiquiri de Frutilla Frozen"` (`BEB-DAI-400`) ante una reposición en barra sin pisar descuentos concurrentes.
@@ -383,7 +383,7 @@ db.productos_combos.updateOne(
   }
 );
 ```
-> *Evidencia (![Evidencia](docs/img/08-consulta-escritura2.png))*: muestra el stock antes y después del incremento atómico.
+> *Evidencia (![Evidencia](docs/img/07-consultas-escrituras.png))*: muestra el stock antes y después del incremento atómico.
 
 #### Escritura 3 — Eliminación segura con verificación previa
 - **Problema de negocio**: eliminar un ticket de prueba anulado (`NP-TEST-ELIMINAR-01`) verificando antes con `countDocuments` y `findOne` que el filtro coincide únicamente con el registro esperado.
@@ -393,7 +393,7 @@ db.tickets_consumiciones.countDocuments(filtroBaja);
 db.tickets_consumiciones.findOne(filtroBaja, { codigo_qr: 1, estado: 1 });
 db.tickets_consumiciones.deleteOne(filtroBaja);
 ```
-> *Evidencia (![Evidencia](docs/img/09-consulta-escritura3.png))*: muestra la verificación previa (1 coincidencia) y la confirmación `deletedCount: 1`.
+> *Evidencia (![Evidencia](docs/img/07-consultas-escrituras.png))*: muestra la verificación previa (1 coincidencia) y la confirmación `deletedCount: 1`.
 
 ---
 
