@@ -1,0 +1,148 @@
+[
+  {
+    "_id": { "$oid": "674f40000000000000000401" },
+    "codigo_comprobante": "CNJ-20261121-001",
+    "fecha_canje": { "$date": "2026-11-22T01:15:00Z" },
+    "estado": "confirmado",
+    "ticket_id": { "$oid": "674f30000000000000000306" },
+    "evento_id": { "$oid": "674f10000000000000000101" },
+    "barra": { "codigo": "BAR-01", "nombre": "Barra Central" },
+    "bartender_codigo": "BART-104",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000201" }, "nombre_snapshot": "Fernet con Cola 500ml", "cantidad": 1 }
+    ],
+    "unidades_totales": 1
+  },
+  {
+    "_id": { "$oid": "674f40000000000000000402" },
+    "codigo_comprobante": "CNJ-20261121-002",
+    "fecha_canje": { "$date": "2026-11-22T03:10:00Z" },
+    "estado": "confirmado",
+    "ticket_id": { "$oid": "674f30000000000000000306" },
+    "evento_id": { "$oid": "674f10000000000000000101" },
+    "barra": { "codigo": "BAR-01", "nombre": "Barra Central" },
+    "bartender_codigo": "BART-104",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000201" }, "nombre_snapshot": "Fernet con Cola 500ml", "cantidad": 1 }
+    ],
+    "unidades_totales": 1
+  },
+  {
+    "_id": { "$oid": "674f40000000000000000403" },
+    "codigo_comprobante": "CNJ-20261121-003",
+    "fecha_canje": { "$date": "2026-11-22T00:50:00Z" },
+    "estado": "confirmado",
+    "ticket_id": { "$oid": "674f30000000000000000307" },
+    "evento_id": { "$oid": "674f10000000000000000101" },
+    "barra": { "codigo": "BAR-02", "nombre": "Barra VIP Norte" },
+    "bartender_codigo": "BART-201",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000207" }, "nombre_snapshot": "Espumante Extra Brut 750ml", "cantidad": 1 },
+      { "producto_id": { "$oid": "674f20000000000000000202" }, "nombre_snapshot": "Gin Tonic Frutos Rojos", "cantidad": 2 }
+    ],
+    "unidades_totales": 3
+  },
+  {
+    "_id": { "$oid": "674f40000000000000000404" },
+    "codigo_comprobante": "CNJ-20261121-004",
+    "fecha_canje": { "$date": "2026-11-22T02:25:00Z" },
+    "estado": "confirmado",
+    "ticket_id": { "$oid": "674f30000000000000000307" },
+    "evento_id": { "$oid": "674f10000000000000000101" },
+    "barra": { "codigo": "BAR-02", "nombre": "Barra VIP Norte" },
+    "bartender_codigo": "BART-201",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000207" }, "nombre_snapshot": "Espumante Extra Brut 750ml", "cantidad": 1 }
+    ],
+    "unidades_totales": 1,
+    "nota_barra": "Entregado en mesa M-11 con frapera extra."
+  },
+  {
+    "_id": { "$oid": "674f40000000000000000405" },
+    "codigo_comprobante": "CNJ-20261121-005",
+    "fecha_canje": { "$date": "2026-11-22T04:05:00Z" },
+    "estado": "confirmado",
+    "ticket_id": { "$oid": "674f30000000000000000307" },
+    "evento_id": { "$oid": "674f10000000000000000101" },
+    "barra": { "codigo": "BAR-02", "nombre": "Barra VIP Norte" },
+    "bartender_codigo": "BART-202",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000202" }, "nombre_snapshot": "Gin Tonic Frutos Rojos", "cantidad": 1 }
+    ],
+    "unidades_totales": 1
+  },
+  {
+    "_id": { "$oid": "674f40000000000000000406" },
+    "codigo_comprobante": "CNJ-20261128-001",
+    "fecha_canje": { "$date": "2026-11-29T01:45:00Z" },
+    "estado": "confirmado",
+    "ticket_id": { "$oid": "674f30000000000000000308" },
+    "evento_id": { "$oid": "674f10000000000000000102" },
+    "barra": { "codigo": "BAR-01", "nombre": "Barra Central" },
+    "bartender_codigo": "BART-109",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000210" }, "nombre_snapshot": "Combo Amigos x4 Cervezas", "cantidad": 1 }
+    ],
+    "unidades_totales": 1
+  },
+  {
+    "_id": { "$oid": "674f40000000000000000407" },
+    "codigo_comprobante": "CNJ-20261205-001",
+    "fecha_canje": { "$date": "2026-12-06T00:40:00Z" },
+    "estado": "confirmado",
+    "ticket_id": { "$oid": "674f30000000000000000301" },
+    "evento_id": { "$oid": "674f10000000000000000103" },
+    "barra": { "codigo": "BAR-01", "nombre": "Barra Central" },
+    "bartender_codigo": "BART-101",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000201" }, "nombre_snapshot": "Fernet con Cola 500ml", "cantidad": 1 }
+    ],
+    "unidades_totales": 1
+  },
+  {
+    "_id": { "$oid": "674f40000000000000000408" },
+    "codigo_comprobante": "CNJ-20261205-002",
+    "fecha_canje": { "$date": "2026-12-06T01:05:00Z" },
+    "estado": "revertido",
+    "ticket_id": { "$oid": "674f30000000000000000301" },
+    "evento_id": { "$oid": "674f10000000000000000103" },
+    "barra": { "codigo": "BAR-04", "nombre": "Barra Patio" },
+    "bartender_codigo": "BART-305",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000205" }, "nombre_snapshot": "Agua Mineral Sin Gas 500ml", "cantidad": 1 }
+    ],
+    "unidades_totales": 1,
+    "motivo_reversion": "Lectura duplicada de QR por corte momentaneo de Wi-Fi en barra patio.",
+    "revertido_en": { "$date": "2026-12-06T01:07:00Z" }
+  },
+  {
+    "_id": { "$oid": "674f40000000000000000409" },
+    "codigo_comprobante": "CNJ-20261114-001",
+    "fecha_canje": { "$date": "2026-11-15T01:20:00Z" },
+    "estado": "confirmado",
+    "ticket_id": { "$oid": "674f30000000000000000313" },
+    "evento_id": { "$oid": "674f10000000000000000108" },
+    "barra": { "codigo": "BAR-01", "nombre": "Barra Subsuelo" },
+    "bartender_codigo": "BART-112",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000203" }, "nombre_snapshot": "Vodka con Energizante", "cantidad": 2 },
+      { "producto_id": { "$oid": "674f20000000000000000205" }, "nombre_snapshot": "Agua Mineral Sin Gas 500ml", "cantidad": 1 }
+    ],
+    "unidades_totales": 3
+  },
+  {
+    "_id": { "$oid": "674f40000000000000000410" },
+    "codigo_comprobante": "CNJ-20261107-001",
+    "fecha_canje": { "$date": "2026-11-08T02:10:00Z" },
+    "estado": "confirmado",
+    "ticket_id": { "$oid": "674f30000000000000000314" },
+    "evento_id": { "$oid": "674f10000000000000000109" },
+    "barra": { "codigo": "BAR-01", "nombre": "Barra Central" },
+    "bartender_codigo": "BART-105",
+    "items_retirados": [
+      { "producto_id": { "$oid": "674f20000000000000000204" }, "nombre_snapshot": "Cerveza Rubia Lata 473ml", "cantidad": 3 }
+    ],
+    "unidades_totales": 3,
+    "nota_barra": "Retiro rapido en horario pico."
+  }
+]

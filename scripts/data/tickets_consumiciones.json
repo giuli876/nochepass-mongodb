@@ -1,0 +1,426 @@
+[
+  {
+    "_id": { "$oid": "674f30000000000000000301" },
+    "codigo_qr": "NP-2026-0001",
+    "estado": "parcialmente_canjeado",
+    "fecha_emision": { "$date": "2026-12-01T15:20:00Z" },
+    "lote_preventa": "LOTE-1",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000103" },
+      "nombre": "Session House Verano",
+      "fecha_inicio": { "$date": "2026-12-05T23:30:00Z" }
+    },
+    "titular": {
+      "alias": "lucia.mza",
+      "dni_simulado": "99100201",
+      "categoria_pase": "general"
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000201" },
+        "nombre_snapshot": "Fernet con Cola 500ml",
+        "tipo": "individual",
+        "cantidad_comprada": 3,
+        "cantidad_restante": 2
+      },
+      {
+        "producto_id": { "$oid": "674f20000000000000000205" },
+        "nombre_snapshot": "Agua Mineral Sin Gas 500ml",
+        "tipo": "individual",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 2
+      }
+    ],
+    "canjes_totales": 1,
+    "ultimo_canje_en": { "$date": "2026-12-06T00:40:00Z" }
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000302" },
+    "codigo_qr": "NP-2026-0002",
+    "estado": "activo",
+    "fecha_emision": { "$date": "2026-12-02T19:00:00Z" },
+    "lote_preventa": "LOTE-1",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000103" },
+      "nombre": "Session House Verano",
+      "fecha_inicio": { "$date": "2026-12-05T23:30:00Z" }
+    },
+    "titular": {
+      "alias": "tomas.g",
+      "dni_simulado": "99100202",
+      "categoria_pase": "vip"
+    },
+    "acceso_vip": {
+      "sector": "Cabin VIP",
+      "mesa_asignada": "M-04",
+      "pulseras": 4
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000209" },
+        "nombre_snapshot": "Combo Mesa Espumante + 2 Energizantes",
+        "tipo": "combo",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 2
+      },
+      {
+        "producto_id": { "$oid": "674f20000000000000000202" },
+        "nombre_snapshot": "Gin Tonic Frutos Rojos",
+        "tipo": "individual",
+        "cantidad_comprada": 4,
+        "cantidad_restante": 4
+      }
+    ],
+    "canjes_totales": 0
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000303" },
+    "codigo_qr": "NP-2026-0003",
+    "estado": "activo",
+    "fecha_emision": { "$date": "2026-12-03T11:15:00Z" },
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000103" },
+      "nombre": "Session House Verano",
+      "fecha_inicio": { "$date": "2026-12-05T23:30:00Z" }
+    },
+    "titular": {
+      "alias": "sofia.rrpp",
+      "dni_simulado": "99100203",
+      "categoria_pase": "cortesia"
+    },
+    "emitido_por_rrpp": "RRPP-NORTE-07",
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000204" },
+        "nombre_snapshot": "Cerveza Rubia Lata 473ml",
+        "tipo": "individual",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 2
+      }
+    ],
+    "observaciones": "Ingreso valido hasta la 01:30 hs.",
+    "canjes_totales": 0
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000304" },
+    "codigo_qr": "NP-2026-0004",
+    "estado": "activo",
+    "fecha_emision": { "$date": "2026-12-04T14:05:00Z" },
+    "lote_preventa": "LOTE-2",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000103" },
+      "nombre": "Session House Verano",
+      "fecha_inicio": { "$date": "2026-12-05T23:30:00Z" }
+    },
+    "titular": {
+      "alias": "martin.dev",
+      "dni_simulado": "99100204",
+      "categoria_pase": "general"
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000208" },
+        "nombre_snapshot": "Combo Previa x2 Fernet + Agua",
+        "tipo": "combo",
+        "cantidad_comprada": 1,
+        "cantidad_restante": 1
+      },
+      {
+        "producto_id": { "$oid": "674f20000000000000000211" },
+        "nombre_snapshot": "Daiquiri de Frutilla Frozen",
+        "tipo": "individual",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 2
+      }
+    ],
+    "canjes_totales": 0
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000305" },
+    "codigo_qr": "NP-2026-0005",
+    "estado": "activo",
+    "fecha_emision": { "$date": "2026-12-04T16:40:00Z" },
+    "lote_preventa": "LOTE-2",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000103" },
+      "nombre": "Session House Verano",
+      "fecha_inicio": { "$date": "2026-12-05T23:30:00Z" }
+    },
+    "titular": {
+      "alias": "camila.v",
+      "dni_simulado": "99100205",
+      "categoria_pase": "general"
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000212" },
+        "nombre_snapshot": "Whisky Importado Reserva 750ml",
+        "tipo": "individual",
+        "cantidad_comprada": 1,
+        "cantidad_restante": 1
+      },
+      {
+        "producto_id": { "$oid": "674f20000000000000000206" },
+        "nombre_snapshot": "Bebida Energizante 250ml",
+        "tipo": "individual",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 2
+      }
+    ],
+    "canjes_totales": 0
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000306" },
+    "codigo_qr": "NP-2026-0006",
+    "estado": "agotado",
+    "fecha_emision": { "$date": "2026-11-18T12:00:00Z" },
+    "lote_preventa": "LOTE-1",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000101" },
+      "nombre": "Noche Electronica Neon",
+      "fecha_inicio": { "$date": "2026-11-21T23:30:00Z" }
+    },
+    "titular": {
+      "alias": "diego.r",
+      "dni_simulado": "99100206",
+      "categoria_pase": "general"
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000201" },
+        "nombre_snapshot": "Fernet con Cola 500ml",
+        "tipo": "individual",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 0
+      }
+    ],
+    "canjes_totales": 2,
+    "ultimo_canje_en": { "$date": "2026-11-22T03:10:00Z" }
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000307" },
+    "codigo_qr": "NP-2026-0007",
+    "estado": "agotado",
+    "fecha_emision": { "$date": "2026-11-19T20:10:00Z" },
+    "lote_preventa": "LOTE-2",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000101" },
+      "nombre": "Noche Electronica Neon",
+      "fecha_inicio": { "$date": "2026-11-21T23:30:00Z" }
+    },
+    "titular": {
+      "alias": "valentina.p",
+      "dni_simulado": "99100207",
+      "categoria_pase": "vip"
+    },
+    "acceso_vip": {
+      "sector": "Terraza VIP",
+      "mesa_asignada": "M-11",
+      "pulseras": 6
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000207" },
+        "nombre_snapshot": "Espumante Extra Brut 750ml",
+        "tipo": "individual",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 0
+      },
+      {
+        "producto_id": { "$oid": "674f20000000000000000202" },
+        "nombre_snapshot": "Gin Tonic Frutos Rojos",
+        "tipo": "individual",
+        "cantidad_comprada": 3,
+        "cantidad_restante": 0
+      }
+    ],
+    "canjes_totales": 3,
+    "ultimo_canje_en": { "$date": "2026-11-22T04:05:00Z" }
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000308" },
+    "codigo_qr": "NP-2026-0008",
+    "estado": "parcialmente_canjeado",
+    "fecha_emision": { "$date": "2026-11-25T18:30:00Z" },
+    "lote_preventa": "LOTE-1",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000102" },
+      "nombre": "Retro Pop 2000s",
+      "fecha_inicio": { "$date": "2026-11-28T23:00:00Z" }
+    },
+    "titular": {
+      "alias": "bruno.k",
+      "dni_simulado": "99100208",
+      "categoria_pase": "general"
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000210" },
+        "nombre_snapshot": "Combo Amigos x4 Cervezas",
+        "tipo": "combo",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 1
+      }
+    ],
+    "canjes_totales": 1,
+    "ultimo_canje_en": { "$date": "2026-11-29T01:45:00Z" }
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000309" },
+    "codigo_qr": "NP-2026-0009",
+    "estado": "activo",
+    "fecha_emision": { "$date": "2026-12-04T21:00:00Z" },
+    "lote_preventa": "LOTE-1",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000104" },
+      "nombre": "Fiesta Urbana Bass",
+      "fecha_inicio": { "$date": "2026-12-12T23:00:00Z" }
+    },
+    "titular": {
+      "alias": "agustina.s",
+      "dni_simulado": "99100209",
+      "categoria_pase": "general"
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000203" },
+        "nombre_snapshot": "Vodka con Energizante",
+        "tipo": "individual",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 2
+      }
+    ],
+    "canjes_totales": 0
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000310" },
+    "codigo_qr": "NP-2026-0010",
+    "estado": "activo",
+    "fecha_emision": { "$date": "2026-12-05T10:00:00Z" },
+    "lote_preventa": "LOTE-1",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000106" },
+      "nombre": "Especial Navidad Midnight",
+      "fecha_inicio": { "$date": "2026-12-25T01:00:00Z" }
+    },
+    "titular": {
+      "alias": "federico.z",
+      "dni_simulado": "99100210",
+      "categoria_pase": "vip"
+    },
+    "acceso_vip": {
+      "sector": "Terraza VIP",
+      "mesa_asignada": "M-02",
+      "pulseras": 5
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000209" },
+        "nombre_snapshot": "Combo Mesa Espumante + 2 Energizantes",
+        "tipo": "combo",
+        "cantidad_comprada": 2,
+        "cantidad_restante": 2
+      },
+      {
+        "producto_id": { "$oid": "674f20000000000000000205" },
+        "nombre_snapshot": "Agua Mineral Sin Gas 500ml",
+        "tipo": "individual",
+        "cantidad_comprada": 4,
+        "cantidad_restante": 4
+      }
+    ],
+    "canjes_totales": 0
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000311" },
+    "codigo_qr": "NP-2026-0011",
+    "estado": "anulado",
+    "fecha_emision": { "$date": "2026-12-03T09:30:00Z" },
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000110" },
+      "nombre": "Edicion Suspendida Tormenta",
+      "fecha_inicio": { "$date": "2026-12-08T22:00:00Z" }
+    },
+    "titular": {
+      "alias": "clara.test",
+      "dni_simulado": "99100211",
+      "categoria_pase": "cortesia"
+    },
+    "emitido_por_rrpp": "RRPP-CENTRO-02",
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000205" },
+        "nombre_snapshot": "Agua Mineral Sin Gas 500ml",
+        "tipo": "individual",
+        "cantidad_comprada": 1,
+        "cantidad_restante": 1
+      }
+    ],
+    "observaciones": "Anulado automaticamente por suspension del evento.",
+    "canjes_totales": 0
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000312" },
+    "codigo_qr": "NP-TEST-ELIMINAR-01",
+    "estado": "anulado",
+    "fecha_emision": { "$date": "2026-12-01T08:00:00Z" },
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000110" },
+      "nombre": "Edicion Suspendida Tormenta",
+      "fecha_inicio": { "$date": "2026-12-08T22:00:00Z" }
+    },
+    "titular": {
+      "alias": "prueba.baja",
+      "dni_simulado": "99000999",
+      "categoria_pase": "general"
+    },
+    "consumiciones_disponibles": [
+      {
+        "producto_id": { "$oid": "674f20000000000000000205" },
+        "nombre_snapshot": "Agua Mineral Sin Gas 500ml",
+        "tipo": "individual",
+        "cantidad_comprada": 1,
+        "cantidad_restante": 1
+      }
+    ],
+    "observaciones": "Registro de prueba reservado para verificacion de deleteOne seguro.",
+    "canjes_totales": 0
+  },
+      {
+    "_id": { "$oid": "674f30000000000000000313" },
+    "codigo_qr": "NP-2026-0013",
+    "estado": "agotado",
+    "fecha_emision": { "$date": "2026-11-10T13:00:00Z" },
+    "lote_preventa": "LOTE-1",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000108" },
+      "nombre": "Noche Techno Industrial",
+      "fecha_inicio": { "$date": "2026-11-14T23:59:00Z" }
+    },
+    "titular": { "alias": "nico.t", "dni_simulado": "99100212", "categoria_pase": "general" },
+    "consumiciones_disponibles": [
+      { "producto_id": { "$oid": "674f20000000000000000203" }, "nombre_snapshot": "Vodka con Energizante", "tipo": "individual", "cantidad_comprada": 2, "cantidad_restante": 0 },
+      { "producto_id": { "$oid": "674f20000000000000000205" }, "nombre_snapshot": "Agua Mineral Sin Gas 500ml", "tipo": "individual", "cantidad_comprada": 1, "cantidad_restante": 0 }
+    ],
+    "canjes_totales": 1,
+    "ultimo_canje_en": { "$date": "2026-11-15T01:20:00Z" }
+  },
+  {
+    "_id": { "$oid": "674f30000000000000000314" },
+    "codigo_qr": "NP-2026-0014",
+    "estado": "agotado",
+    "fecha_emision": { "$date": "2026-11-03T17:00:00Z" },
+    "lote_preventa": "LOTE-1",
+    "evento": {
+      "evento_id": { "$oid": "674f10000000000000000109" },
+      "nombre": "Cumbia y Cachengue Fest",
+      "fecha_inicio": { "$date": "2026-11-07T23:00:00Z" }
+    },
+    "titular": { "alias": "romina.c", "dni_simulado": "99100213", "categoria_pase": "general" },
+    "consumiciones_disponibles": [
+      { "producto_id": { "$oid": "674f20000000000000000204" }, "nombre_snapshot": "Cerveza Rubia Lata 473ml", "tipo": "individual", "cantidad_comprada": 3, "cantidad_restante": 0 }
+    ],
+    "canjes_totales": 1,
+    "ultimo_canje_en": { "$date": "2026-11-08T02:10:00Z" }
+  }
+]

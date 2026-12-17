@@ -1,0 +1,199 @@
+[
+  {
+    "_id": { "$oid": "674f10000000000000000101" },
+    "codigo": "EVT-2026-1121",
+    "nombre": "Noche Electronica Neon",
+    "fecha_inicio": { "$date": "2026-11-21T23:30:00Z" },
+    "fecha_fin": { "$date": "2026-11-22T06:00:00Z" },
+    "estado": "finalizado",
+    "aforo_maximo": 1200,
+    "metricas_precalculadas": { "tickets_emitidos": 980, "canjes_realizados": 1420 },
+    "sectores": [
+      { "codigo": "GEN", "nombre": "Pista General", "capacidad": 900 },
+      { "codigo": "VIP", "nombre": "Terraza VIP", "capacidad": 300 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-01", "nombre": "Barra Central", "sector": "GEN" },
+      { "barra_id": "BAR-02", "nombre": "Barra VIP Norte", "sector": "VIP" }
+    ],
+    "lineup_djs": ["DJ Nova", "Klara Beats", "Lucas V"],
+    "cierre_operativo": {
+      "hora_cierre_real": { "$date": "2026-11-22T06:15:00Z" },
+      "observaciones": "Cierre sin incidentes; quiebre menor de hielo en Barra Central a las 04:30."
+    }
+  },
+  {
+    "_id": { "$oid": "674f10000000000000000102" },
+    "codigo": "EVT-2026-1128",
+    "nombre": "Retro Pop 2000s",
+    "fecha_inicio": { "$date": "2026-11-28T23:00:00Z" },
+    "fecha_fin": { "$date": "2026-11-29T05:30:00Z" },
+    "estado": "finalizado",
+    "aforo_maximo": 950,
+    "metricas_precalculadas": { "tickets_emitidos": 810, "canjes_realizados": 1105 },
+    "sectores": [
+      { "codigo": "GEN", "nombre": "Pista General", "capacidad": 800 },
+      { "codigo": "VIP", "nombre": "Palco Alto", "capacidad": 150 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-01", "nombre": "Barra Central", "sector": "GEN" },
+      { "barra_id": "BAR-03", "nombre": "Barra Palco", "sector": "VIP" }
+    ],
+    "cierre_operativo": {
+      "hora_cierre_real": { "$date": "2026-11-29T05:35:00Z" },
+      "observaciones": "Operacion normal."
+    }
+  },
+  {
+    "_id": { "$oid": "674f10000000000000000103" },
+    "codigo": "EVT-2026-1205",
+    "nombre": "Session House Verano",
+    "fecha_inicio": { "$date": "2026-12-05T23:30:00Z" },
+    "fecha_fin": { "$date": "2026-12-06T06:30:00Z" },
+    "estado": "en_curso",
+    "aforo_maximo": 1400,
+    "metricas_precalculadas": { "tickets_emitidos": 1120, "canjes_realizados": 485 },
+    "sectores": [
+      { "codigo": "GEN", "nombre": "Pista General", "capacidad": 1000 },
+      { "codigo": "VIP", "nombre": "Cabin VIP", "capacidad": 250 },
+      { "codigo": "PAT", "nombre": "Patio Abierto", "capacidad": 150 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-01", "nombre": "Barra Central", "sector": "GEN" },
+      { "barra_id": "BAR-02", "nombre": "Barra VIP Norte", "sector": "VIP" },
+      { "barra_id": "BAR-04", "nombre": "Barra Patio", "sector": "PAT" }
+    ],
+    "lineup_djs": ["Mateo R", "Sonia Pulse"],
+    "reglas_acceso": { "edad_minima": 21, "dress_code": "Smart casual" }
+  },
+  {
+    "_id": { "$oid": "674f10000000000000000104" },
+    "codigo": "EVT-2026-1212",
+    "nombre": "Fiesta Urbana Bass",
+    "fecha_inicio": { "$date": "2026-12-12T23:00:00Z" },
+    "fecha_fin": { "$date": "2026-12-13T06:00:00Z" },
+    "estado": "programado",
+    "aforo_maximo": 1100,
+    "metricas_precalculadas": { "tickets_emitidos": 420, "canjes_realizados": 0 },
+    "sectores": [
+      { "codigo": "GEN", "nombre": "Campo", "capacidad": 900 },
+      { "codigo": "VIP", "nombre": "Sector Stage", "capacidad": 200 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-01", "nombre": "Barra Central", "sector": "GEN" },
+      { "barra_id": "BAR-02", "nombre": "Barra Stage", "sector": "VIP" }
+    ],
+    "reglas_acceso": { "edad_minima": 18, "dress_code": "Libre" }
+  },
+  {
+    "_id": { "$oid": "674f10000000000000000105" },
+    "codigo": "EVT-2026-1219",
+    "nombre": "Pre-Navidad Sunset",
+    "fecha_inicio": { "$date": "2026-12-19T20:00:00Z" },
+    "fecha_fin": { "$date": "2026-12-20T04:00:00Z" },
+    "estado": "programado",
+    "aforo_maximo": 800,
+    "metricas_precalculadas": { "tickets_emitidos": 310, "canjes_realizados": 0 },
+    "sectores": [
+      { "codigo": "PAT", "nombre": "Jardin Sunset", "capacidad": 550 },
+      { "codigo": "VIP", "nombre": "Deck VIP", "capacidad": 250 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-04", "nombre": "Barra Patio", "sector": "PAT" },
+      { "barra_id": "BAR-05", "nombre": "Barra Deck", "sector": "VIP" }
+    ],
+    "tematica": "Sunset Open Air"
+  },
+  {
+    "_id": { "$oid": "674f10000000000000000106" },
+    "codigo": "EVT-2026-1225",
+    "nombre": "Especial Navidad Midnight",
+    "fecha_inicio": { "$date": "2026-12-25T01:00:00Z" },
+    "fecha_fin": { "$date": "2026-12-25T07:30:00Z" },
+    "estado": "programado",
+    "aforo_maximo": 1600,
+    "metricas_precalculadas": { "tickets_emitidos": 640, "canjes_realizados": 0 },
+    "sectores": [
+      { "codigo": "GEN", "nombre": "Pista Principal", "capacidad": 1200 },
+      { "codigo": "VIP", "nombre": "Terraza VIP", "capacidad": 400 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-01", "nombre": "Barra Central", "sector": "GEN" },
+      { "barra_id": "BAR-02", "nombre": "Barra VIP Norte", "sector": "VIP" },
+      { "barra_id": "BAR-06", "nombre": "Barra Express", "sector": "GEN" }
+    ],
+    "lineup_djs": ["DJ Kairo", "Valen M", "Tomas Fer"]
+  },
+  {
+    "_id": { "$oid": "674f10000000000000000107" },
+    "codigo": "EVT-2027-0101",
+    "nombre": "Ano Nuevo White Party",
+    "fecha_inicio": { "$date": "2027-01-01T01:30:00Z" },
+    "fecha_fin": { "$date": "2027-01-01T08:00:00Z" },
+    "estado": "programado",
+    "aforo_maximo": 1800,
+    "metricas_precalculadas": { "tickets_emitidos": 510, "canjes_realizados": 0 },
+    "sectores": [
+      { "codigo": "GEN", "nombre": "Pista Principal", "capacidad": 1300 },
+      { "codigo": "VIP", "nombre": "Sector Mesas", "capacidad": 500 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-01", "nombre": "Barra Central", "sector": "GEN" },
+      { "barra_id": "BAR-02", "nombre": "Barra VIP Norte", "sector": "VIP" }
+    ],
+    "tematica": "Dress Code Blanco",
+    "reglas_acceso": { "edad_minima": 21, "dress_code": "Total White" }
+  },
+  {
+    "_id": { "$oid": "674f10000000000000000108" },
+    "codigo": "EVT-2026-1114",
+    "nombre": "Noche Techno Industrial",
+    "fecha_inicio": { "$date": "2026-11-14T23:59:00Z" },
+    "fecha_fin": { "$date": "2026-11-15T06:30:00Z" },
+    "estado": "finalizado",
+    "aforo_maximo": 1000,
+    "metricas_precalculadas": { "tickets_emitidos": 950, "canjes_realizados": 1290 },
+    "sectores": [
+      { "codigo": "GEN", "nombre": "Subsuelo", "capacidad": 850 },
+      { "codigo": "VIP", "nombre": "Cabina", "capacidad": 150 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-01", "nombre": "Barra Subsuelo", "sector": "GEN" }
+    ]
+  },
+  {
+    "_id": { "$oid": "674f10000000000000000109" },
+    "codigo": "EVT-2026-1107",
+    "nombre": "Cumbia y Cachengue Fest",
+    "fecha_inicio": { "$date": "2026-11-07T23:00:00Z" },
+    "fecha_fin": { "$date": "2026-11-08T05:30:00Z" },
+    "estado": "finalizado",
+    "aforo_maximo": 1300,
+    "metricas_precalculadas": { "tickets_emitidos": 1240, "canjes_realizados": 1850 },
+    "sectores": [
+      { "codigo": "GEN", "nombre": "Pista General", "capacidad": 1050 },
+      { "codigo": "VIP", "nombre": "Balcon VIP", "capacidad": 250 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-01", "nombre": "Barra Central", "sector": "GEN" },
+      { "barra_id": "BAR-02", "nombre": "Barra VIP Norte", "sector": "VIP" }
+    ]
+  },
+  {
+    "_id": { "$oid": "674f10000000000000000110" },
+    "codigo": "EVT-2026-1208",
+    "nombre": "Edicion Suspendida Tormenta",
+    "fecha_inicio": { "$date": "2026-12-08T22:00:00Z" },
+    "fecha_fin": { "$date": "2026-12-09T04:00:00Z" },
+    "estado": "cancelado",
+    "aforo_maximo": 700,
+    "metricas_precalculadas": { "tickets_emitidos": 0, "canjes_realizados": 0 },
+    "sectores": [
+      { "codigo": "PAT", "nombre": "Patio Abierto", "capacidad": 700 }
+    ],
+    "barras_habilitadas": [
+      { "barra_id": "BAR-04", "nombre": "Barra Patio", "sector": "PAT" }
+    ],
+    "motivo_cancelacion": "Alerta meteorologica por tormenta electrica."
+  }
+]

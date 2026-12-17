@@ -1,0 +1,15 @@
+# Archivos de clave y secretos (NUNCA subir al repositorio)
+config/nochepass.key
+config/*.key
+*.key
+.env
+
+# Datos locales del Replica Set y logs de ejecucion en Windows
+data-rs/
+logs/
+respaldos/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
