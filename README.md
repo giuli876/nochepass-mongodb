@@ -352,7 +352,7 @@ db.tickets_consumiciones.find(
   { _id: 0, codigo_qr: 1, "titular.alias": 1, consumiciones_disponibles: 1 }
 );
 ```
-> *Evidencia (![Evidencia](docs/img/06-consulta-lectura5.png))*: demuestra que `$elemMatch` evita falsos positivos entre elementos distintos del arreglo.
+> *Evidencia (![Evidencia](docs/img/06-consultas-lectura-5.png))*: demuestra que `$elemMatch` evita falsos positivos entre elementos distintos del arreglo.
 
 ### Operaciones de escritura (3 obligatorias)
 
