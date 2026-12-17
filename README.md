@@ -200,7 +200,9 @@ flowchart LR
     N2 <-- "Heartbeats + keyFile" --> N3
 ```
 
-> **Evidencia gráfica (![Evidencia](docs/img/01-arquitectura.png))**: agregar captura del diagrama o de la vista del clúster en MongoDB Compass / `rs.status()`. *Qué muestra*: topología de los 3 nodos activos. *Qué demuestra*: alta disponibilidad con autenticación interna mediante `keyFile`.
+![Estado del Replica Set rs0 en mongosh](docs/img/01-arquitectura.png)
+
+*Evidencia — Estado del clúster (`rs.status()`)*: salida en `mongosh` autenticado con `admin_nochepass` sobre la cadena completa del Replica Set `rs0`, confirmando los 3 nodos activos (`127.0.0.1:27017` como `PRIMARY`, `127.0.0.1:27018` como `SECONDARY` y `127.0.0.1:27019` como `ARBITER`) con autorización obligatoria y `keyFile` interno.
 
 ---
 
@@ -306,7 +308,9 @@ db.tickets_consumiciones.findOne({
   codigo_qr: "NP-2026-0001"
 });
 ```
-> *Evidencia (![Evidencia](docs/img/02-consultas-lectura-1-2.png))*: captura de salida en `mongosh` o Compass mostrando el documento único recuperado vía índice `ux_tickets_qr`.
+![Evidencia Lectura 1 — Búsqueda exacta de ticket por código QR](docs/img/02-consultas-lectura-1-2.png)
+
+*Evidencia*: captura de salida en `mongosh` o Compass mostrando el documento único recuperado vía índice `ux_tickets_qr`.
 
 #### Lectura 2 — Operadores de comparación (`$in` y `$lt`)
 - **Problema de negocio**: identificar qué tragos o botellas activos tienen menos de 30 unidades en barra para reponer antes de abrir puertas.
@@ -317,7 +321,9 @@ db.productos_combos.find({
   stock_disponible: { $lt: 30 }
 }).sort({ stock_disponible: 1 });
 ```
-> *Evidencia (![Evidencia](docs/img/02-consultas-lectura-1-2.png))*: muestra el resultado filtrado y ordenado por stock ascendente.
+![Evidencia Lectura 2 — Operadores de comparación $in y $lt sobre stock](docs/img/02-consultas-lectura-1-2.png)
+
+*Evidencia*: muestra el resultado filtrado y ordenado por stock ascendente.
 
 #### Lectura 3 — Propiedades anidadas con notación de punto (*dot notation*)
 - **Problema de negocio**: listar los tickets VIP activos para el evento en curso `"Session House Verano"` para control de acceso en sector VIP.
@@ -328,7 +334,9 @@ db.tickets_consumiciones.find({
   estado: "activo"
 });
 ```
-> *Evidencia (![Evidencia](docs/img/04-consultas-lectura-3-4.png))*: demuestra la consulta directa sobre subdocumentos embebidos sin desarmar estructuras.
+![Evidencia Lectura 3 — Propiedades anidadas con notación de punto](docs/img/04-consultas-lectura-3-4.png)
+
+*Evidencia*: demuestra la consulta directa sobre subdocumentos embebidos sin desarmar estructuras.
 
 #### Lectura 4 — Proyección excluyendo explícitamente el `_id`
 - **Problema de negocio**: alimentar las pantallas públicas de la barra mostrando únicamente nombre, categoría y precio de la carta activa, ocultando `_id` y stock interno.
@@ -338,7 +346,9 @@ db.productos_combos.find(
   { _id: 0, nombre: 1, categoria: 1, precio_lista: 1 }
 ).sort({ categoria: 1, precio_lista: 1 });
 ```
-> *Evidencia (![Evidencia](docs/img/04-consultas-lectura-3-4.png))*: verifica que los documentos devueltos no contienen `_id`.
+![Evidencia Lectura 4 — Proyección excluyendo _id](docs/img/04-consultas-lectura-3-4.png)
+
+*Evidencia*: verifica que los documentos devueltos no contienen `_id`.
 
 #### Lectura 5 — Filtro sobre elementos de un arreglo con `$elemMatch`
 - **Problema de negocio**: detectar tickets vigentes que aún tengan al menos un ítem de tipo `"combo"` con `cantidad_restante >= 1` (ambas condiciones sobre el mismo subdocumento).
@@ -353,7 +363,9 @@ db.tickets_consumiciones.find(
   { _id: 0, codigo_qr: 1, "titular.alias": 1, consumiciones_disponibles: 1 }
 );
 ```
-> *Evidencia (![Evidencia](docs/img/06-consultas-lectura-5.png))*: demuestra que `$elemMatch` evita falsos positivos entre elementos distintos del arreglo.
+![Evidencia Lectura 5 — Filtro sobre arreglo con $elemMatch](docs/img/06-consultas-lectura-5.png)
+
+*Evidencia*: demuestra que `$elemMatch` evita falsos positivos entre elementos distintos del arreglo.
 
 ### Operaciones de escritura (3 obligatorias)
 
@@ -371,7 +383,9 @@ db.productos_combos.updateOne(
   }
 );
 ```
-> *Evidencia (![Evidencia](docs/img/07-consultas-escrituras.png))*: muestra `matchedCount: 1, modifiedCount: 1` y el campo nuevo persistido.
+![Evidencia Escritura 1 — Actualización con $set](docs/img/07-consultas-escrituras.png)
+
+*Evidencia*: muestra `matchedCount: 1, modifiedCount: 1` y el campo nuevo persistido.
 
 #### Escritura 2 — Actualización atómica con `$inc`
 - **Problema de negocio**: sumar 25 unidades al stock de `"Daiquiri de Frutilla Frozen"` (`BEB-DAI-400`) ante una reposición en barra sin pisar descuentos concurrentes.
@@ -384,7 +398,9 @@ db.productos_combos.updateOne(
   }
 );
 ```
-> *Evidencia (![Evidencia](docs/img/07-consultas-escrituras.png))*: muestra el stock antes y después del incremento atómico.
+![Evidencia Escritura 2 — Incremento atómico de stock con $inc](docs/img/07-consultas-escrituras.png)
+
+*Evidencia*: muestra el stock antes y después del incremento atómico.
 
 #### Escritura 3 — Eliminación segura con verificación previa
 - **Problema de negocio**: eliminar un ticket de prueba anulado (`NP-TEST-ELIMINAR-01`) verificando antes con `countDocuments` y `findOne` que el filtro coincide únicamente con el registro esperado.
@@ -394,7 +410,9 @@ db.tickets_consumiciones.countDocuments(filtroBaja);
 db.tickets_consumiciones.findOne(filtroBaja, { codigo_qr: 1, estado: 1 });
 db.tickets_consumiciones.deleteOne(filtroBaja);
 ```
-> *Evidencia (![Evidencia](docs/img/07-consultas-escrituras.png))*: muestra la verificación previa (1 coincidencia) y la confirmación `deletedCount: 1`.
+![Evidencia Escritura 3 — Eliminación segura con verificación previa](docs/img/07-consultas-escrituras.png)
+
+*Evidencia*: muestra la verificación previa (1 coincidencia) y la confirmación `deletedCount: 1`.
 
 ---
 
@@ -429,7 +447,7 @@ Resultado: de 120 intentos, 3 fallaron durante la elección (≈9 segundos) y 11
 
 ## 8. Transacción ACID
 
-El proceso crítico elegido es el **canje de consumición en barra**, implementado en [`scripts/transaccion.js`](scripts/transaccion.js) mediante `session.startTransaction({ readConcern: { level: "snapshot" }, writeConcern: { w: "majority" } })`.
+El proceso crítico elegido es el **canje de consumición en barra**, implementado en [`scripts/transaccion.js`](scripts/transaccion.js) mediante `sesion.startTransaction({ readConcern: { level: "snapshot" }, writeConcern: { w: "majority" } })`.
 
 > **Requisito operativo**: ejecutar con los **3 nodos activos** y con el usuario de aplicación (`app_nochepass`). Todas las operaciones se ejecutan sobre `sesion.getDatabase("nochepass_db")` para que pertenezcan a la transacción.
 
@@ -475,7 +493,9 @@ mongosh "mongodb://127.0.0.1:27017,127.0.0.1:27018,127.0.0.1:27019/nochepass_db?
 ### Por qué esta configuración mitiga los ataques históricos de secuestro de datos
 Los incidentes masivos de *ransomware* contra instancias de MongoDB afectaron servidores publicados sin autenticación habilitada y escuchando en `0.0.0.0`, lo que permitía a atacantes conectarse de forma anónima, leer bases completas y ejecutar `dropDatabase`. Con `security.authorization: enabled`, `security.keyFile`, `bindIp: 127.0.0.1` y separación estricta entre `admin_nochepass` y `app_nochepass`, ningún cliente anónimo ni nodo externo puede ejecutar comandos ni acceder al `oplog`, y una eventual vulnerabilidad en la aplicación queda acotada únicamente a operaciones de lectura/escritura dentro de `nochepass_db`.
 
-> *Evidencia (![Evidencia](docs/img/15-seguridad-rechazo-anonimo.png))*: captura de la terminal mostrando el error `requires authentication` sin credenciales y la conexión exitosa usando `app_nochepass`.
+![Evidencia Seguridad — Rechazo de acceso anónimo y conexión con app_nochepass](docs/img/15-seguridad-rechazo-anonimo.png)
+
+*Evidencia*: captura de la terminal mostrando el error `requires authentication` sin credenciales y la conexión exitosa usando `app_nochepass`.
 
 ---
 

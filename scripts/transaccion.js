@@ -1,6 +1,6 @@
 // ==============================================================================
 // scripts/transaccion.js
-// Transaccion ACID multi-documento en NochePass usando session.startTransaction().
+// Transaccion ACID multi-documento en NochePass usando sesion.startTransaction().
 // IMPORTANTE:
 //   1) Ejecutar con los 3 nodos del Replica Set funcionando (en PSA, w: "majority"
 //      requiere que ambos nodos con datos esten activos).
